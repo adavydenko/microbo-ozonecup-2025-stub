@@ -1,0 +1,24 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# Celery and message broker
+celery==5.3.4
+redis==5.0.1
+
+# Utilities
+python-multipart==0.0.6
+aiofiles==23.2.1
+requests==2.31.0
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Monitoring
+flower==2.0.1
+
+
+# Or-Tools
+ortools==9.14
