@@ -2,7 +2,7 @@ from random import randrange
 
 from numpy.testing import assert_array_equal
 
-from pyworkforce.breaks.breaks_coverage import calculate_coverage
+from task_lib.model.breaks.breaks_coverage import calculate_coverage
 
 _1h = int(1 * 60 / 15)
 _12h = 12 * _1h

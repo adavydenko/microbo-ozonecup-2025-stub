@@ -1,5 +1,6 @@
 from random import randrange
-from pyworkforce.breaks.breaks_intervals_scheduling_sat import BreaksIntervalsScheduling
+
+from task_lib.model.breaks.breaks_intervals_scheduling_sat import BreaksIntervalsScheduling
 
 
 def get_12h_break_config():
